@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kspace-playground"
+version = "0.1.0"
+description = "Interactive MRI k-space and Fourier-transform playground"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "scikit-image", "matplotlib", "PyWavelets", "gradio", "pooch"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
